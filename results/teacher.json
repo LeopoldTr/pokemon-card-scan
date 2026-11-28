@@ -1,0 +1,215 @@
+{
+ "name": "teacher",
+ "model": "teacher",
+ "conf": 0.5,
+ "val": {
+  "photos": 121,
+  "tp": 139,
+  "fp": 24,
+  "real": 139,
+  "missed": 19,
+  "precision": 0.852760736196319,
+  "recall_all": 0.879746835443038,
+  "recall": 1.0,
+  "f1": 0.9205298013245032,
+  "precision_ci": [
+   0.7572010476878612,
+   0.9312795608108108
+  ],
+  "recall_all_ci": [
+   0.7117220675252349,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.8618263017418992,
+   0.9644171362617965
+  ],
+  "fp_ci": [
+   11.0,
+   40.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ },
+ "classifieds-test": {
+  "photos": 239,
+  "tp": 291,
+  "fp": 33,
+  "real": 291,
+  "missed": 32,
+  "precision": 0.8981481481481481,
+  "recall_all": 0.9009287925696594,
+  "recall": 1.0,
+  "f1": 0.9463414634146341,
+  "precision_ci": [
+   0.8566649892163911,
+   0.9352803006576886
+  ],
+  "recall_all_ci": [
+   0.7493255824429945,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.9227997317662248,
+   0.9665579710144928
+  ],
+  "fp_ci": [
+   20.0,
+   47.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ },
+ "ebay-test": {
+  "photos": 121,
+  "tp": 123,
+  "fp": 6,
+  "real": 123,
+  "missed": 0,
+  "precision": 0.9534883720930233,
+  "recall_all": 1.0,
+  "recall": 1.0,
+  "f1": 0.9761904761904763,
+  "precision_ci": [
+   0.8695652173913043,
+   1.0
+  ],
+  "recall_all_ci": [
+   1.0,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.9302325581395349,
+   1.0
+  ],
+  "fp_ci": [
+   0.0,
+   18.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ },
+ "slabs-test": {
+  "photos": 85,
+  "tp": 93,
+  "fp": 1,
+  "real": 93,
+  "missed": 0,
+  "precision": 0.9893617021276596,
+  "recall_all": 1.0,
+  "recall": 1.0,
+  "f1": 0.9946524064171123,
+  "precision_ci": [
+   0.9708666476299258,
+   1.0
+  ],
+  "recall_all_ci": [
+   1.0,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.9852179986765679,
+   1.0
+  ],
+  "fp_ci": [
+   0.0,
+   3.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ },
+ "slabs762-test": {
+  "photos": 229,
+  "tp": 244,
+  "fp": 9,
+  "real": 244,
+  "missed": 0,
+  "precision": 0.9644268774703557,
+  "recall_all": 1.0,
+  "recall": 1.0,
+  "f1": 0.9818913480885312,
+  "precision_ci": [
+   0.939245072139809,
+   0.9877049180327869
+  ],
+  "recall_all_ci": [
+   1.0,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.9686708281695764,
+   0.9938144329896906
+  ],
+  "fp_ci": [
+   3.0,
+   16.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ },
+ "slabs762-train": {
+  "photos": 532,
+  "tp": 568,
+  "fp": 9,
+  "real": 568,
+  "missed": 0,
+  "precision": 0.9844020797227037,
+  "recall_all": 1.0,
+  "recall": 1.0,
+  "f1": 0.9921397379912663,
+  "precision_ci": [
+   0.9732608384262796,
+   0.9931746418704
+  ],
+  "recall_all_ci": [
+   1.0,
+   1.0
+  ],
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "f1_ci": [
+   0.9864492513703418,
+   0.9965756346720278
+  ],
+  "fp_ci": [
+   4.0,
+   15.0
+  ],
+  "corner_px_mean": 0.0,
+  "corner_px_median": 0.0,
+  "corner_px_p90": 0.0,
+  "corner_ordered_mean": 0.0
+ }
+}

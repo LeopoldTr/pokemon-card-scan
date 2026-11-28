@@ -1,0 +1,5 @@
+hf-dataset/data/
+__pycache__/
+*.pyc
+.DS_Store
+training/work/

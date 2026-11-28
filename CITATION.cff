@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite CardCorpus."
+title: "pokemon-card-scan: a small corner detector and a labelled photo set for Pokémon cards"
+type: software
+version: 0.1.0
+date-released: 2026-11-28
+license: Apache-2.0
+repository-code: "https://github.com/LeopoldTr/pokemon-card-scan"
+url: "https://leopoldtr.github.io/pokemon-card-scan"
+authors:
+  - family-names: Tripot
+    given-names: Léopold
+abstract: >-
+  A YOLO11n-pose card corner detector distilled from the CardCorpus QuadDet detector (ONNX, fp32 and int8),
+  and 2,462 labelled real-world Pokémon card photos (eBay, graded slabs, classified ads) with fixed splits.
+keywords:
+  - pokemon
+  - trading cards
+  - card detection
+  - knowledge distillation
+references:
+  - type: software
+    title: "CardCorpus Pokémon card scanner"
+    authors:
+      - name: "The CardCorpus Authors"
+    url: "https://pokemon.cardcorpus.com"
+    repository-code: "https://github.com/cardcorpus/pokemon-card-scanner"
+    license: Apache-2.0
+    notes: "Code Apache-2.0; its matcher is a DINOv3 fine-tune under the DINOv3 License. Models: https://huggingface.co/cardcorpus/pokemon-card-scanner"
+  - type: article
+    title: "DINOv3"
+    authors:
+      - {family-names: Siméoni, given-names: Oriane}
+      - {family-names: Vo, given-names: Huy V.}
+      - {family-names: Seitzer, given-names: Maximilian}
+      - {family-names: Baldassarre, given-names: Federico}
+      - {family-names: Oquab, given-names: Maxime}
+      - {family-names: Jose, given-names: Cijo}
+      - {family-names: Khalidov, given-names: Vasil}
+      - {family-names: Szafraniec, given-names: Marc}
+      - {family-names: Yi, given-names: Seungeun}
+      - {family-names: Ramamonjisoa, given-names: Michaël}
+      - {family-names: Massa, given-names: Francisco}
+      - {family-names: Haziza, given-names: Daniel}
+      - {family-names: Wehrstedt, given-names: Luca}
+      - {family-names: Wang, given-names: Jianyuan}
+      - {family-names: Darcet, given-names: Timothée}
+      - {family-names: Moutakanni, given-names: Théo}
+      - {family-names: Sentana, given-names: Leonel}
+      - {family-names: Roberts, given-names: Claire}
+      - {family-names: Vedaldi, given-names: Andrea}
+      - {family-names: Tolan, given-names: Jamie}
+      - {family-names: Brandt, given-names: John}
+      - {family-names: Couprie, given-names: Camille}
+      - {family-names: Mairal, given-names: Julien}
+      - {family-names: Jégou, given-names: Hervé}
+      - {family-names: Labatut, given-names: Patrick}
+      - {family-names: Bojanowski, given-names: Piotr}
+    year: 2025
+    journal: "arXiv preprint arXiv:2508.10104"
+    url: "https://arxiv.org/abs/2508.10104"
+  - type: software
+    title: "Ultralytics YOLO"
+    authors:
+      - {family-names: Jocher, given-names: Glenn}
+      - {family-names: Qiu, given-names: Jing}
+      - {family-names: Chaurasia, given-names: Ayush}
+    url: "https://github.com/ultralytics/ultralytics"
+    license: AGPL-3.0
+  - type: dataset
+    title: "TCGdex: multilingual Pokémon TCG card database"
+    authors:
+      - name: "The TCGdex contributors"
+    url: "https://tcgdex.dev"
+    repository-code: "https://github.com/tcgdex/cards-database"

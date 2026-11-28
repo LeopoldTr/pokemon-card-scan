@@ -1,0 +1,21 @@
+{
+ "split": "classifieds-test",
+ "cards": 291,
+ "photos": "labelled photos with at least one real card",
+ "teacher_quaddet": {
+  "correct": 283,
+  "top1": 0.9725085910652921
+ },
+ "ft-n640-640": {
+  "correct": 278,
+  "top1": 0.9553264604810997
+ },
+ "diff_student_minus_teacher": -0.0172,
+ "diff_ci95_photo_bootstrap": [
+  -0.0474,
+  0.0101
+ ],
+ "student_only_right": 5,
+ "teacher_only_right": 10,
+ "pipeline": "production CardCorpus pipeline (matcher, picker, verifier, number reader) with QuadDet replaced by the student boxes; see training/distill/e2e_full.py"
+}
