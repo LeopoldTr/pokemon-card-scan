@@ -9,7 +9,7 @@ A small, fast Pokémon card detector (YOLO11n-pose, 4 corners per card) distille
 | Model (ONNX fp32 + int8) | [https://huggingface.co/LeoTri/pokemon-card-detector](https://huggingface.co/LeoTri/pokemon-card-detector) |
 | Dataset (2,462 photos) | [https://huggingface.co/datasets/LeoTri/pokemon-card-photos](https://huggingface.co/datasets/LeoTri/pokemon-card-photos) |
 | Catalogue (272,526 card pictures) | [https://huggingface.co/datasets/LeoTri/pokemon-card-catalogue](https://huggingface.co/datasets/LeoTri/pokemon-card-catalogue) |
-| Site | [https://leopoldtr.github.io/pokemon-card-scan](https://leopoldtr.github.io/pokemon-card-scan) |
+| Write-up | [https://leopold.tripot.dev/blog/pokemon-card-scan/](https://leopold.tripot.dev/blog/pokemon-card-scan/) |
 
 ## Why
 
