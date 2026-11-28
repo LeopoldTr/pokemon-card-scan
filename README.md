@@ -88,11 +88,11 @@ Other credits: [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) (s
 
 | Part | Licence |
 |---|---|
-| Code (`training/`, `hf-dataset/build.py`, `hf-model/example.py`, `site/`) | Apache-2.0, `LICENSE` |
+| Code (`hf-dataset/build.py`, `hf-model/example.py`, `site/`) | Apache-2.0, `LICENSE` |
+| Training code (`training/`) | AGPL-3.0, `training/LICENSE`, since it builds on Ultralytics (AGPL-3.0) |
 | Model weights (`hf-model/*.onnx`) | AGPL-3.0, `LICENSE-MODEL`. They are derived from Ultralytics YOLO11 pose weights, which are AGPL-3.0. |
 | Dataset (`hf-dataset/data/`) | CC BY-NC 4.0, `LICENSE-DATASET`, with the notice below |
 
-`training/` imports `ultralytics` (AGPL-3.0): running or redistributing it together with Ultralytics falls under their terms.
 
 Dataset notice: the photos belong to their original sellers and the card artwork is © Nintendo / Creatures / GAME FREAK / The Pokémon Company (and Wizards of the Coast for older cards). They are shared for non-commercial research use only. Pokémon and character names are trademarks of their owners; this project is not affiliated with or endorsed by them. To have a photo removed, open an issue on https://github.com/LeopoldTr/pokemon-card-scan/issues with the file name; it will be dropped from the next release.
 
