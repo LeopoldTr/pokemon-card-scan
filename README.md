@@ -8,6 +8,7 @@ A small, fast Pokémon card detector (YOLO11n-pose, 4 corners per card) distille
 |---|---|
 | Model (ONNX fp32 + int8) | [https://huggingface.co/LeoTri/pokemon-card-detector](https://huggingface.co/LeoTri/pokemon-card-detector) |
 | Dataset (2,462 photos) | [https://huggingface.co/datasets/LeoTri/pokemon-card-photos](https://huggingface.co/datasets/LeoTri/pokemon-card-photos) |
+| Catalogue (272,526 card pictures) | [https://huggingface.co/datasets/LeoTri/pokemon-card-catalogue](https://huggingface.co/datasets/LeoTri/pokemon-card-catalogue) |
 | Site | [https://leopoldtr.github.io/pokemon-card-scan](https://leopoldtr.github.io/pokemon-card-scan) |
 
 ## Why
@@ -76,6 +77,8 @@ Reading the label of graded slabs: RapidOCR on the strip above the card (cut fro
 | `eval-ebay` | 700 | eBay listing photos, 410 raw and 290 graded, 17 of them lots (no card label); card id and language labels |
 | `slabs` | 762 | graded slabs from 8 graders (ACE, BGS, CCC, CGC, Collect Aura, PCA, SGC, TAG) |
 | `classifieds` | 1,000 | first photo of Marktplaats / Kleinanzeigen / Subito ads; one box per card, reviewed card by card |
+
+The reference side is a second dataset, [LeoTri/pokemon-card-catalogue](https://huggingface.co/datasets/LeoTri/pokemon-card-catalogue): 272,526 catalogue pictures (198,849 cards, 14 languages, 36.7 GB of WebP in Parquet shards) with set, number, name, rarity and edition, to match photos against. Metadata CC BY 4.0, pictures (c) their owners, research use.
 
 ## Repository layout
 
