@@ -49,6 +49,24 @@ Pick: `ft-n640-640` has the best classifieds F1 (0.971), the best recall of all 
 
 Top-1 card identification on classifieds-test (291 cards), full CardCorpus pipeline (matcher, picker, verifier, number reader) with QuadDet replaced by the student's boxes: teacher 97.3 % (283/291), student 95.5 % (278/291), difference -1.7 points, 95 % CI [-4.7, +1.0] (photo bootstrap). Raw: `results/e2e-full.json`. The matcher is CardCorpus's, under its own licence, and is not redistributed here.
 
+
+### Slab labels (PSA, BGS, CGC...)
+
+Reading the label of graded slabs: RapidOCR on the strip above the card (cut from the detector's corners), then a rule-based parser of grader and grade. Measured on 1,002 slab photos of the dataset (slabs and graded eBay photos): grader and grade both right on 950 (94.8 %), grade right on 959 (95.7 %), **never a wrong grade**; the other 43 return nothing. The parser lives in the private price-estimator app and is not released here; the labels to measure your own are in the dataset.
+
+| Grader | Right | Photos | % |
+|---|---|---|---|
+| PSA | 259 | 260 | 99.6 |
+| BGS | 108 | 115 | 93.9 |
+| CGC | 106 | 108 | 98.1 |
+| PCA | 96 | 99 | 97.0 |
+| CCC | 118 | 126 | 93.7 |
+| TAG | 98 | 103 | 95.1 |
+| ACE | 31 | 33 | 93.9 |
+| Collect Aura | 105 | 123 | 85.4 |
+| Others (SGC, SFG, SGS…) | 29 | 35 | 82.9 |
+| **All** | **950** | **1,002** | **94.8** |
+
 ## Dataset
 
 2,462 photos in three subsets, EXIF-free, with fixed seeded splits (`splits`), boxes, card ids ([TCGdex](https://tcgdex.dev) ids), language, grader and grade. Details and caveats in [hf-dataset/README.md](hf-dataset/README.md). Build it with `hf-dataset/build.py` from the private working corpus.

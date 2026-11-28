@@ -55,6 +55,7 @@ footer{margin-top:48px;color:var(--mut);font-size:.85rem}
 <div class="stat"><b>~5x</b><span>faster than the teacher on one CPU thread (24.8 vs 131.5 ms)</span></div>
 <div class="stat"><b>0.882</b><span>recall of all cards on held-out ad photos (teacher 0.901)</span></div>
 <div class="stat"><b>95.5 %</b><span>end-to-end top-1 vs 97.3 % with the teacher</span></div>
+<div class="stat"><b>99.6 %</b><span>PSA labels read right (grader and grade), 94.8 % over 8 graders, never a wrong grade</span></div>
 <div class="stat"><b>3.4 MB</b><span>int8 model (fp32: 11.0 MB)</span></div>
 </div>
 
@@ -71,6 +72,22 @@ footer{margin-top:48px;color:var(--mut);font-size:.85rem}
 <h2>All candidates</h2>
 <div class="scroll"><table id="tbl"></table></div>
 <p class="mut">eBay and slabs F1: agreement with the teacher's boxes on 121 and 85 held-out photos (no human boxes there). Corner error in pixels, photo long side 1600.</p>
+
+<h2>Slab labels</h2>
+<p>Reading the label of graded slabs: RapidOCR on the strip above the card (cut from the detector's corners), then a rule-based parser of grader and grade. Measured on 1,002 slab photos of the dataset (slabs and graded eBay photos): grader and grade both right on 950 (94.8 %), grade right on 959 (95.7 %), <strong>never a wrong grade</strong>; the other 43 return nothing. The parser lives in the private price-estimator app and is not released here; the labels to measure your own are in the dataset.</p>
+<div class="scroll"><table>
+<tr><th>Grader</th><th>Right</th><th>Photos</th><th>%</th></tr>
+<tr><td>PSA</td><td>259</td><td>260</td><td>99.6</td></tr>
+<tr><td>BGS</td><td>108</td><td>115</td><td>93.9</td></tr>
+<tr><td>CGC</td><td>106</td><td>108</td><td>98.1</td></tr>
+<tr><td>PCA</td><td>96</td><td>99</td><td>97.0</td></tr>
+<tr><td>CCC</td><td>118</td><td>126</td><td>93.7</td></tr>
+<tr><td>TAG</td><td>98</td><td>103</td><td>95.1</td></tr>
+<tr><td>ACE</td><td>31</td><td>33</td><td>93.9</td></tr>
+<tr><td>Collect Aura</td><td>105</td><td>123</td><td>85.4</td></tr>
+<tr><td>Others (SGC, SFG, SGS…)</td><td>29</td><td>35</td><td>82.9</td></tr>
+<tr><td><strong>All</strong></td><td><strong>950</strong></td><td><strong>1,002</strong></td><td><strong>94.8</strong></td></tr>
+</table></div>
 
 <h2>Use it</h2>
 <pre>pip install onnxruntime opencv-python numpy
